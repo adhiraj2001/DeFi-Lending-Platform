@@ -1,3 +1,7 @@
+<!-- <p align="center">
+<img src="images/agriculture.jpg" alt="Overview" border="0">
+</p> -->
+
 # DeFi Lending Platform
 
 A decentralized peer-to-peer lending platform that enables farmers and workers to access microfinanced loans without traditional banking intermediaries. Borrowers create loan requests with collateral, lenders compete with interest rate offers, and smart contracts automatically handle fund transfers and repayments.
@@ -21,7 +25,7 @@ Watch our DApp in action: [Demo Video](https://drive.google.com/file/d/1Nl1A1M9t
 ## How It Works
 
 <p align="center">
-<img src="https://i.ibb.co/z54hX1v/Untitled-Workspace.png" alt="Project Design" border="0">
+<img src="images/overview.png" alt="Project Design" border="0">
 </p>
 
 The platform operates through a simple workflow:
