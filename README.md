@@ -1,62 +1,67 @@
-# Team 8
-- [Adhiraj Deshmukh](https://github.com/adhiraj2001)
-- [Yash Agrawal](https://github.com/yash8589)
-- [Hariharan](https://github.com/hashtaghari)
-- [Amey Kunte](https://github.com/ameykunte)
+# DeFi Lending Platform
 
-# Project Design
+A decentralized peer-to-peer lending platform that enables farmers and workers to access microfinanced loans without traditional banking intermediaries. Borrowers create loan requests with collateral, lenders compete with interest rate offers, and smart contracts automatically handle fund transfers and repayments.
 
-<p align ="center">
-<img src="https://i.ibb.co/z54hX1v/Untitled-Workspace.png" alt="reva" border="0">
+## Demonstration
+
+Watch our DApp in action: [Demo Video](https://drive.google.com/file/d/1Nl1A1M9tSSSCcvrRiWKAgZ-b1Ne3qDAM/view?usp=sharing)
+
+## Features
+
+* **Create Loan Proposals** - Borrowers submit requests with desired amount, repayment timeline, and digital collateral documentation
+* **Competitive Lending** - Multiple lenders review proposals and submit offers with their preferred interest rates
+* **Borrower Choice** - Borrowers compare offers and select the most favorable terms
+* **Secure Collateral Storage** - Documents stored using IPFS (decentralized file storage) with unique content IDs for verification
+* **Automated Transactions** - Smart contracts handle fund transfers automatically when borrowers accept lender offers
+* **Flexible Repayment** - Borrowers can repay anytime before the due date with interest calculated based on loan duration
+* **Automatic Enforcement** - If repayment deadline passes, collateral access is automatically revoked and can be auctioned
+
+> **Note:** Generate your collateral file CID [here](https://www.dreamlink.cloud/) before submitting it as mortgage documentation.
+
+## How It Works
+
+<p align="center">
+<img src="https://i.ibb.co/z54hX1v/Untitled-Workspace.png" alt="Project Design" border="0">
 </p>
 
-# Demonstration 
+The platform operates through a simple workflow:
 
-Demonstration of our Dapp is added to [this link](https://drive.google.com/file/d/1Nl1A1M9tSSSCcvrRiWKAgZ-b1Ne3qDAM/view?usp=sharing).
+1. **Loan Request** - Borrower submits proposal with amount, timeline, and collateral
+2. **Lender Proposals** - Multiple lenders review and submit competitive offers
+3. **Selection** - Borrower evaluates and picks the best terms
+4. **Verification** - Selected lender reviews collateral documentation
+5. **Transfer** - Funds automatically disbursed via smart contract
+6. **Repayment** - Borrower repays loan with calculated interest
 
-<div id="features" />
+**Built with:** Ethereum blockchain for decentralized transactions, Solidity smart contracts for autonomous execution, IPFS for secure document storage, Web3.js for blockchain interaction, MetaMask for wallet management, Truffle framework for development, and Ganache for local testing.
 
-<!-- GETTING STARTED -->
-# Features
+## Project Goals
 
-* Borrowers can create their loan proposal with the amount they want, their favourable repayment due date and CID of their mortgage uploaded on IPFS.
-> As of now we are using a decentralised public IPFS gateway. To use our DApp generate your file CID [here](https://www.dreamlink.cloud/) before adding it as a mortgage.
-* Lender's can verify the borrower's data and send their proposal with their favourable interest rate.
-* Borrower's can choose multiple lenders of their interest.
-* Borrower can repay the loan anytime they want before the due date and amortized loan will be transacted.
-* After the repayment date has passed, borrower cannot repay the loan and their mortgage will be revoked and auctioned off.
+* **Financial Inclusion** - Provide accessible microfinance to underbanked populations excluded from traditional banking systems
+* **Fair Market Rates** - Enable competitive interest rates through marketplace dynamics where lenders compete for borrowers
+* **Transparency** - Eliminate predatory lending practices with clear, automated terms enforced by smart contracts
+* **Community Accountability** - Build trust through collateral requirements and social accountability mechanisms
 
-<div id="technologies-used" />
+## Local Setup
 
-# Technologies, Libraries and Packages Used
+> **Pre-Requisites:**
+> - Ganache
+> - MetaMask
+> - Truffle
 
-1. Ethereum
-2. Solidity
-3. Truffle
-4. MetaMask
-5. JavaScript
-6. Ganache
-7. Web3
-8. jQuery
-
-
-<div id="local-setup" />
-
-# Local Setup
-
-> **Pre-Requisites**
-> Ganache 
-> MetaMask
-> Truffle
 1. Clone the repository
    ```sh
-    git clone https://github.com/adhiraj2001/Lending-Platform-DApp.git && cd Lending-Platform-DApp/App
-    ```
-2. Open Ganache to run your local blockchain.
-3. Run this command to build your smart contracts.
-    ```sh
-    truffle migrate --reset
-    truffle test
-    ```
-4. Update your config.js present in frontend directory using abi and address present in build files.
-5. Run on your local host and connect your wallet with metamask to perfrom the transactions.
+   git clone https://gitlab.com/DASS2k22/DASS2K22-Team-8.git
+   ```
+
+2. Open Ganache to run your local blockchain
+
+3. Build and test your smart contracts
+   ```sh
+   truffle migrate --reset
+   truffle test
+   ```
+
+4. Update `config.js` in the frontend directory using the contract ABI and address from the build files
+
+5. Run on your local host and connect your MetaMask wallet to perform transactions
